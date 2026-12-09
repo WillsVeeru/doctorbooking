@@ -975,6 +975,12 @@ body[data-page="8"] .appointments-results #list>article.appointment-list-item .a
 body[data-page="8"] .appointments-results #list>article.appointment-list-item>.row:has(>b){margin-top:auto}
 @media(max-width:600px){body[data-page="8"] .appointments-results #list>article.appointment-list-item>.live-doctor-summary{min-height:0}}
 /* One label-to-field spacing rule throughout the booking flow, at every size. */
+/* The same provider portrait is used throughout discovery, checkout and history. */
+body[data-page] img.doctor-photo{display:block;object-fit:cover;object-position:center 28%;background:#e5efe7}
+body[data-page="3"] img.profile-doctor-icon.doctor-photo{object-fit:cover;object-position:center 28%;overflow:hidden}
+body[data-page] .checkout-item:has(>.checkout-doctor-photo){display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:12px;align-items:center}
+body[data-page] .checkout-item>.checkout-doctor-photo{width:44px;height:52px;border:1px solid #d8e4db;border-radius:12px;flex-shrink:0}
+body[data-page] .checkout-item:has(>.checkout-doctor-photo)>span{min-width:0}
 /* Appointment management forms share the checkout dialog's visual hierarchy. */
 body[data-page="8"] #demoManage .appointment-manage-summary{display:grid;gap:5px;padding:16px;border:1px solid #dce9df;border-radius:16px;background:#f3f8f4;color:#617668;font-size:13px;line-height:1.6}
 body[data-page="8"] #demoManage .appointment-manage-caption{color:#7b8b80;font-size:12px}

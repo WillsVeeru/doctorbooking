@@ -1,0 +1,31 @@
+{
+  "purpose": "AI-generated illustrative portraits for fictional prototype doctors. Replace with verified provider photos before production.",
+  "mode": "Built-in image generation",
+  "portraits": [
+    {
+      "doctorId": 1,
+      "asset": "doctor-ananya.png",
+      "prompt": "Use case: photorealistic-natural. Asset type: square doctor avatar for a healthcare website prototype. Create one realistic head-and-shoulders studio photographic portrait of a fictional Indian female general physician around 40 years old, warm professional smile, medium brown skin, dark hair tied neatly back, white medical coat over a muted teal blouse. Centered front-facing composition, full head visible with generous space above and to either side so a small square or rounded avatar crop preserves the face. Soft pale sage grey seamless backdrop, even natural studio light, realistic skin texture, understated premium clinical directory photography. No text, no name badge, no logos, no watermark. One person only. Not a real person. Save as a single square portrait image."
+    },
+    {
+      "doctorId": 2,
+      "asset": "doctor-vikram.png",
+      "prompt": "Use case: photorealistic-natural. Asset type: square doctor avatar for a healthcare website prototype. Create one realistic head-and-shoulders studio photographic portrait of a fictional Indian male general physician around 38 years old, friendly professional expression, medium brown skin, short neat black hair, clean shaven, white medical coat over a light blue shirt. Centered front-facing composition, full head visible with generous space above and to either side so a small square or rounded avatar crop preserves the face. Soft pale sage grey seamless backdrop, even natural studio light, realistic skin texture, understated premium clinical directory photography. No text, no name badge, no logos, no watermark. One person only. Not a real person. Save as a single square portrait image."
+    },
+    {
+      "doctorId": 3,
+      "asset": "doctor-meera.png",
+      "prompt": "Use case: photorealistic-natural. Asset type: square doctor avatar for a healthcare website prototype. Create one realistic head-and-shoulders studio photographic portrait of a fictional Indian female cardiologist around 45 years old, calm friendly professional smile, medium brown skin, dark shoulder-length hair, discreet rectangular eyeglasses, white medical coat over a muted blue blouse. Centered front-facing composition, full head visible with generous space above and to either side so a small square or rounded avatar crop preserves the face. Soft pale sage grey seamless backdrop, even natural studio light, realistic skin texture, understated premium clinical directory photography. No text, no name badge, no logos, no watermark. One person only. Not a real person. Save as a single square portrait image."
+    },
+    {
+      "doctorId": 4,
+      "asset": "doctor-karthik.png",
+      "prompt": "Use case: photorealistic-natural. Asset type: square doctor avatar for a healthcare website prototype. Create one realistic head-and-shoulders studio photographic portrait of a fictional Indian male dermatologist around 34 years old, warm confident professional smile, medium brown skin, short slightly wavy black hair and neatly trimmed beard, white medical coat over a pale sage shirt. Centered front-facing composition, full head visible with generous space above and to either side so a small square or rounded avatar crop preserves the face. Soft pale sage grey seamless backdrop, even natural studio light, realistic skin texture, understated premium clinical directory photography. No text, no name badge, no logos, no watermark. One person only. Not a real person. Save as a single square portrait image."
+    },
+    {
+      "doctorId": 5,
+      "asset": "doctor-sravani.png",
+      "prompt": "Use case: photorealistic-natural. Asset type: square doctor avatar for a healthcare website prototype. Create one realistic head-and-shoulders studio photographic portrait of a fictional Indian female gynaecologist around 42 years old, warm reassuring professional smile, medium brown skin, dark hair in a neat low bun, white medical coat over a muted lavender blouse. Centered front-facing composition, full head visible with generous space above and to either side so a small square or rounded avatar crop preserves the face. Soft pale sage grey seamless backdrop, even natural studio light, realistic skin texture, understated premium clinical directory photography. No text, no name badge, no logos, no watermark. One person only. Not a real person. Save as a single square portrait image."
+    }
+  ]
+}
